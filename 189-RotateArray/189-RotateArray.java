@@ -1,28 +1,20 @@
-// Last updated: 03/06/2026, 11:10:49
+// Last updated: 07/12/2026, 15:09:29
 1class Solution {
 2    public void rotate(int[] nums, int k) {
-3       int l=nums.length;
-4       int[] temp=new int[l];
-5       int m=k;
-6       k%=l;
-7       int j=0;
-8
-9       if(l!=1 &&  m!=0){
-10       while((l-k)<l) {
-11        temp[j]=nums[l-k];
-12        j++;
-13        k--;
-14       }
-15    
-16    for(int i=0;i<(l-k);i++){
-17        if (j<l){
-18        temp[j]=nums[i];
-19        j++;
-20        }
-21    }
-22    for(int i=0;i<l;i++){
-23        nums[i]=temp[i];
-24    }
-25    }
-26}}
-27
+3        int n = nums.length ;
+4        k=k%n;
+5        int[] arr = new int[n];
+6        int j = 0;
+7        for (int i = nums.length - k; i < n; i++) {
+8            arr[j] = nums[i];
+9            j++;
+10        }
+11        for (int i = 0; i < n - k; i++) {
+12            arr[j] = nums[i];
+13            j++;
+14        }
+15        for (int i = 0; i < n; i++) {
+16            nums[i] = arr[i];
+17        }
+18    }
+19}
