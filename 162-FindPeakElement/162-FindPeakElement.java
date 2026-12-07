@@ -1,4 +1,4 @@
-// Last updated: 07/12/2026, 11:28:38
+// Last updated: 07/12/2026, 11:29:29
 1class Solution {
 2    public int findPeakElement(int[] nums) {
 3        int left=0;
